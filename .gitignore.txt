@@ -1,0 +1,28 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+
+# Log files
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Env & secrets (jangan commit .env asli)
+.env
+.env.*
+
+# Node / Vite / Frontend
+node_modules/
+dist/
+build/
+.vite/
+.cache/
+*.tsbuildinfo
+coverage/
+
+# Storybook / E2E (kalau nanti dipakai)
+storybook-static/
+.playwright/
+cypress/videos/
+cypress/screenshots/
